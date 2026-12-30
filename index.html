@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the traditional foods, ingredients and culture of Chin State, Myanmar.">
+  <title>Taste of Chin | Traditional Food of Chin State</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Taste of Chin home">
+      <span class="brand-mark">C</span>
+      <span>TASTE OF CHIN</span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">Menu</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#dishes">Traditional dishes</a>
+      <a href="#culture">Food culture</a>
+      <a href="#visit">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">Chin State · Myanmar</p>
+        <h1>Food rooted in<br><em>mountains &amp; tradition.</em></h1>
+        <p class="hero-text">Discover the flavours of Chin State—simple ingredients, slow cooking, local herbs and recipes passed through generations.</p>
+        <a class="button" href="#dishes">Explore traditional food <span>↓</span></a>
+      </div>
+      <div class="hero-image" role="img" aria-label="Traditional meal served with rice and vegetables">
+        <div class="image-tag">A taste of<br><strong>the highlands</strong></div>
+      </div>
+    </section>
+
+    <section class="intro section" aria-labelledby="intro-title">
+      <p class="section-label">01 / Introduction</p>
+      <div>
+        <h2 id="intro-title">Honest food, shaped by the land.</h2>
+        <p>Chin traditional cuisine reflects life in Myanmar's highlands. Communities make use of rice, maize, locally grown vegetables, forest ingredients and carefully preserved meat. Meals are often shared, and recipes can vary between Chin communities and villages.</p>
+      </div>
+    </section>
+
+    <section class="dishes section" id="dishes" aria-labelledby="dish-title">
+      <div class="section-heading">
+        <div>
+          <p class="section-label">02 / Food to know</p>
+          <h2 id="dish-title">Traditional favourites</h2>
+        </div>
+        <p>Three widely recognised ingredients and dishes that show the character of Chin cooking.</p>
+      </div>
+
+      <div class="dish-grid">
+        <article class="dish-card">
+          <div class="dish-photo photo-one">
+            <span>01</span>
+          </div>
+          <div class="dish-content">
+            <p class="dish-type">Fermented · Savoury</p>
+            <h3>Fermented Bamboo Shoot</h3>
+            <p>Bamboo shoots are fermented or preserved and used to add a deep, tangy flavour to soups and curries. Preparation differs by household and region.</p>
+            <button class="details-button" data-dish="bamboo">View details <span>+</span></button>
+          </div>
+          <div class="dish-details" id="bamboo" hidden>
+            <p><strong>Common ingredients:</strong> bamboo shoots, chilli, local greens and optional meat or fish.</p>
+            <p><strong>How it is enjoyed:</strong> often cooked slowly and served with rice.</p>
+          </div>
+        </article>
+
+        <article class="dish-card">
+          <div class="dish-photo photo-two">
+            <span>02</span>
+          </div>
+          <div class="dish-content">
+            <p class="dish-type">Smoked · Highland staple</p>
+            <h3>Smoked Meat</h3>
+            <p>Smoking is a practical preservation method and gives meat a distinctive aroma. It can be prepared in different ways across Chin communities.</p>
+            <button class="details-button" data-dish="smoked">View details <span>+</span></button>
+          </div>
+          <div class="dish-details" id="smoked" hidden>
+            <p><strong>Common ingredients:</strong> pork or other locally available meat, smoke and spices or chilli.</p>
+            <p><strong>How it is enjoyed:</strong> cooked with vegetables or added to a warming stew.</p>
+          </div>
+        </article>
+
+        <article class="dish-card">
+          <div class="dish-photo photo-three">
+            <span>03</span>
+          </div>
+          <div class="dish-content">
+            <p class="dish-type">Herbal · Comforting</p>
+            <h3>Local Vegetable Soup</h3>
+            <p>Seasonal vegetables and local herbs are often cooked into light, nourishing soups that complement rice and chilli.</p>
+            <button class="details-button" data-dish="soup">View details <span>+</span></button>
+          </div>
+          <div class="dish-details" id="soup" hidden>
+            <p><strong>Common ingredients:</strong> seasonal greens, chilli, herbs, garlic and local vegetables.</p>
+            <p><strong>How it is enjoyed:</strong> shared at family meals with steamed rice.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="culture" id="culture">
+      <div class="culture-image" role="img" aria-label="Fresh ingredients and herbs from a local kitchen"></div>
+      <div class="culture-copy">
+        <p class="section-label">03 / Food &amp; community</p>
+        <h2>More than a meal.</h2>
+        <p>In Chin communities, food is closely connected with hospitality, family and seasonal life. Sharing dishes around the table helps bring people together, while traditional preservation methods make ingredients available throughout the year.</p>
+        <blockquote>“Respect the ingredient. Share the meal. Honour the tradition.”</blockquote>
+      </div>
+    </section>
+
+    <section class="visit section" id="visit">
+      <p class="section-label">04 / Discover</p>
+      <h2>Experience Chin hospitality.</h2>
+      <p>Chin State is known for its dramatic landscapes and diverse communities. If you visit, seek local guidance and ask about dishes specific to the community you are meeting.</p>
+      <a class="button button-dark" href="#home">Back to top <span>↑</span></a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">TASTE OF CHIN</div>
+    <p>A university project celebrating the food and culture of Chin State.</p>
+    <p>© 2026 · Made for learning and cultural appreciation</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
